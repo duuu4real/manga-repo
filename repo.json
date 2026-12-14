@@ -1,0 +1,14 @@
+{
+  "name": "Mangalek Repo",
+  "plugins": [
+    {
+      "id": "mangalek",
+      "name": "مانجا ليك",
+      "version": "1.0.0",
+      "lang": "ar",
+      "nsfw": false,
+      "icon": "https://mangalek.mangaleknet.com/wp-content/app/lekmanganet/512.png",
+      "entry": "mangalek.plugin.js"
+    }
+  ]
+}
